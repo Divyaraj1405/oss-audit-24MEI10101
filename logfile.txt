@@ -1,0 +1,6 @@
+System started
+Error: file not found
+Warning: low memory
+ERROR: disk issue
+All good
+error: network failed
